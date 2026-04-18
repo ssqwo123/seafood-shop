@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$cLcufuHVVQWJaaV2OdW7y.ZOGUf9E/KogdUC6c3iuWa2V7WkuJwoO"
+    }
+  ],
+  "products": [],
+  "nextProductId": 1
+}
